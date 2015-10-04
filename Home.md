@@ -8,4 +8,8 @@ The unit can be used to push data to the uRADMonitor network, is an enc28j60 min
 
 ![](http://www.pocketmagic.net/wp-content/uploads/2015/03/uradmonitor-diy-kit-06.jpg)
 
-Construction details available [on my blog](http://www.pocketmagic.net/diy-dosimeter-geiger-counter-kit/). Source code (both firmware and PCB layout) are released as open source, under GPL v2.
+Construction details available [on my blog, variant 1.0](http://www.pocketmagic.net/diy-dosimeter-geiger-counter-kit/) and the newer [variant 1.1](http://www.pocketmagic.net/diy-geiger-counter-kit-1-1/). 
+
+![](http://www.pocketmagic.net/wp-content/uploads/2015/10/uRADMonitor_KIT1_6.jpg)
+
+Source code (both firmware and PCB layout) are released as open source, under GPL v2.
