@@ -12,4 +12,4 @@ Construction details available [on my blog, variant 1.0](http://www.pocketmagic.
 
 ![](http://www.pocketmagic.net/wp-content/uploads/2015/10/uRADMonitor_KIT1_6.jpg)
 
-Source code (both firmware and PCB layout) are released as open source, under GPL v2.
+Source code (both firmware and PCB layout) are released as open source, under GPL v3 or newer.
